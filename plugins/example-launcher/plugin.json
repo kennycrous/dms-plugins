@@ -1,0 +1,13 @@
+{
+  "id": "exampleLauncher",
+  "name": "Example Launcher",
+  "description": "A minimal launcher plugin example — adds custom items to Spotlight search",
+  "version": "1.0.0",
+  "author": "kenny",
+  "icon": "search",
+  "type": "launcher",
+  "component": "./ExampleLauncher.qml",
+  "trigger": "!",
+  "capabilities": ["launcher"],
+  "permissions": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": "helloBar",
+  "name": "Hello Bar",
+  "description": "A minimal bar widget example — shows a greeting in DankBar",
+  "version": "1.0.0",
+  "author": "kenny",
+  "icon": "waving_hand",
+  "type": "widget",
+  "component": "./HelloBar.qml",
+  "capabilities": ["dankbar-widget"],
+  "permissions": []
+}

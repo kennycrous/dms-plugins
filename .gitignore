@@ -1,0 +1,19 @@
+# QML build artifacts
+*.qmlc
+*.jsc
+qmlcache/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.qmlls.ini
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
